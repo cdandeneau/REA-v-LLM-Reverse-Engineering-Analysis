@@ -1,6 +1,6 @@
 # Does interactive REA access improve LLM binary analysis?
 
-University of Florida EEL4930 term project. This repository contains the
+University of Florida EEL5935 semester project. This repository contains the
 experiment code, grading criteria, and results from 72 trials on 12 stripped
 x86-64 Linux executables.
 
