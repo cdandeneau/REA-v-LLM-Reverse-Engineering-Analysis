@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Preserve the exact bytes used for the saved evidence and manifest hashes.
+results/evidence/** -text

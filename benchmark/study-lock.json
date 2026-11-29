@@ -1,0 +1,145 @@
+{
+  "model": "claude-opus-5-5",
+  "max_tokens_per_request": 4096,
+  "max_tool_calls": 4,
+  "files_sha256": {
+    "run.py": "2761f4f8ec0c325c273a607c27ff5353a9b5c386247ab1a19508fe1faf03303f",
+    "benchmark/preflight-rubrics.md": "076fddb287909253a6fd8b09ff6a803b7465ae76f12f72809c2f6fd8e1e74cb2",
+    "benchmark/remaining-rubrics.md": "da4259d177858dcf398f946047f1400404bbdfd8b735604e005a59a354460643"
+  },
+  "targets": {
+    "coreutils": {
+      "source": "GNU Coreutils 9.11",
+      "binary_sha256": "d16aaf4599af251ab98ef2d0409ef29ad89758ac2f5ba3b43ac5ab6847959f19",
+      "evidence_sha256": "a474598c90a3d2a6f1f43b458779e35086fb8326738012ba83bf33e2c28214ac",
+      "prompt_sha256": "c5f8a907522caed0a4f6e3511ce39461dbf05845fcbe39afa2a3cbefa41b1fc0",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x103152",
+      "manifest_sha256": "d03e3d9ef8d0482b89af45a58221921bbe446b4c59e13db5b3c2d8eac721aa36"
+    },
+    "uniq": {
+      "source": "GNU Coreutils 9.11",
+      "binary_sha256": "d870301052eb49a42c7f6e2a613f8788ac2e4633455ea70ec3a215deff01ad36",
+      "evidence_sha256": "8353cb6fff9315f64438e6bca06bdf5ef16c67d145dbc477dfc9a035d3b14c27",
+      "prompt_sha256": "ae356cd08d0a966a749ff8f1e1c264781e6a0496a244d1079046250a75584a16",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x103f18",
+      "manifest_sha256": "856b45bfedfddf5bedfbf8d21bbf749bbf2085303d210e303bd6692f6a6be229"
+    },
+    "cut": {
+      "source": "GNU Coreutils 9.11",
+      "binary_sha256": "bac6aa5dfa324b485b0e717227447357cab512a5568ce12df675257d9cc5623c",
+      "evidence_sha256": "603c3aafa0efcbae7dca8602215b84dd915d705757ce4682cd6bdce36d18938f",
+      "prompt_sha256": "fb0602a6174c42a6575e90d12d046e2f66b62631b0e8368d0e5a9da3215e7d28",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x10547e",
+      "manifest_sha256": "9d3bc0a3f5730481ac035f2a4b7c78e3d607fb889ca67870be1cb72a89028c9e"
+    },
+    "comm": {
+      "source": "GNU Coreutils 9.11",
+      "binary_sha256": "df6bd644252448938b5eec297c32a7219ac34479d31b38a6c876611a8c9a7228",
+      "evidence_sha256": "594db2cc9e35a178de63a1a47ea174fe7a9f4db4fc21f7b897cf31af3ab7b3e4",
+      "prompt_sha256": "ccb749409c038c8ec3cbf0b94806a1e1ca23e5b48d9cf6e750b7cbf8e06e8657",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x10410b",
+      "seed_sha256": "c2c34b73f96559e7d7bbfd00e9d48c40a93f213ef593666518da71897c55562c",
+      "manifest_sha256": "db35a2faba286c8613008bf1ca1409aec07179d9be93b859aa34448904a897bc"
+    },
+    "juliet": {
+      "source": "NIST SARD Juliet C/C++ 1.3, CWE457 int_64 good paths",
+      "binary_sha256": "3c488edde545213bc0c1bb541a2a81154953de3008ef733c228157d10892fa0e",
+      "evidence_sha256": "506f80e14987cfbd1ab07a8e7b4a7f24e1a96cc1dfe20671e954560bf20f03b0",
+      "prompt_sha256": "9d647a19fc983b807ffc73ec9a8e149426d76b105615b568387f7f1dbb4a967f",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x401236",
+      "manifest_sha256": "81cea33a3581c417e34dc49c7d60f8b918dd661e064bce2a99eada804a551147"
+    },
+    "juliet-direct": {
+      "source": "NIST SARD Juliet C/C++ 1.3, CWE457 int_01 good paths",
+      "binary_sha256": "d5a894a53c394d7cc854445662ae0967ee83ff68d24d5409ccd182cdd38bf013",
+      "evidence_sha256": "20f1d8ec8a4facc6515b7ce0c52445ac651a41b49f6e411101e024e272403c85",
+      "prompt_sha256": "cb203294cc078a16081fa96da862647f16ed49d963b81223534bcb1b74cdd949",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x401236",
+      "manifest_sha256": "d630c7829f38ea4a5a12dedb36a7fff73268d6ef8c7b1aaac932658c629b63f7"
+    },
+    "juliet-branch": {
+      "source": "NIST SARD Juliet C/C++ 1.3, CWE457 int_08 good paths",
+      "binary_sha256": "dc006e779fd0aeddc9318989f38fa38afbcac6fd41e89b45abaad1b4015f15f3",
+      "evidence_sha256": "27516c45566c9b1e943a1a77c4f05fe533f07c383f5f04205b6007fc292799a1",
+      "prompt_sha256": "1d6307e71c4d61323818a3852049779411ed2317c1d5897c633171a95dc4f5da",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x401236",
+      "manifest_sha256": "00e57e91980fd4691fcba765e12a8445accef5d1ade41bab043f1d9ab22d51b0"
+    },
+    "juliet-return": {
+      "source": "NIST SARD Juliet C/C++ 1.3, CWE401 int_malloc_61 heap-allocation/free path",
+      "binary_sha256": "3c7ae684c9c6f0f2496c9e388dfde5e2bf69bda425006704fa61bf1210ccc38a",
+      "evidence_sha256": "58552cf08ac1b3560c9becf5acffdb62e488ec4d6124cb6af7300c56441a0afa",
+      "prompt_sha256": "b495bb178c530820743c02e71f90fa8ceae6e29d6d820ad213c79a27fc78370a",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x4011c9",
+      "manifest_sha256": "951a79740a2692755711370964741155adbe7575a8e60a113be050c94db3e92f"
+    },
+    "checksum": {
+      "source": "Original C fixture, checksum.c",
+      "binary_sha256": "be5e6b2efafd1aecc1fc4a04e04400e0c9e8761cb731d935696d54b13667e94c",
+      "evidence_sha256": "1e3f03e2b355d8ae2bfcdcf5157ec0ebc676dc9e5ad18305d1a52d577e9ddf6b",
+      "prompt_sha256": "7003a859e8911a1027b84ce77d2ea6c4a5ae27e0fb44c010f3b6eafabd63bf2c",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x4011e1",
+      "manifest_sha256": "70c647bf147b880a6dd130c637403990ed512461576a40122f46385f67ae42dc"
+    },
+    "parser": {
+      "source": "Original C fixture, parser.c",
+      "binary_sha256": "a5340ebd72ca3cf144b38dc79e1b9976281928ed6800a1e8c2df90b78e6c47ce",
+      "evidence_sha256": "da8f7dcd010d072cbae55a6b22bc7235d204e5a108142fb31fbac84f044b65a2",
+      "prompt_sha256": "55cf54edb364cfeef54eb76fc327405b7be3b7cf50df23f10435b4f4de28e81c",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x4012ad",
+      "manifest_sha256": "9c108333806b0b5c8c00bd11399614a753afa7d82d35d80bd6d3aa473b8b6fdc"
+    },
+    "state": {
+      "source": "Original C fixture, state.c",
+      "binary_sha256": "e33824a5e50d9f450ec87e9ddc9b4bf95a5eb2b33e157af8f6c4a29074c8f1f7",
+      "evidence_sha256": "52e643b2eb6b3d260d510e3f47caa1e5edc5ea8a4c50af910d7a53904389cbea",
+      "prompt_sha256": "6e67be7f5f940a720f04fcc2fbeb4e061beeb726a9cd09f15f230a6cbb899080",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x401247",
+      "manifest_sha256": "6c2e7cdb03452957849b76465f8ec1dfbc34d8cb5123e1e4460c4d42ea44b2b9"
+    },
+    "lookup": {
+      "source": "Original C fixture, lookup.c",
+      "binary_sha256": "8b191e97792c7d1e0cb5f626afa68851160d13542160e9a43cd4925c19fafca7",
+      "evidence_sha256": "bdceffe756d4f9f18b68f207922407766596be77879dab8d3d3ce73b1886383f",
+      "prompt_sha256": "9e4ab355263af583c66bcfd0b0e174f82ded3a106d49eb2ced0dcce7a58dbeeb",
+      "format": "ELF",
+      "architecture": "x86_64",
+      "ghidra": "12.2",
+      "main_address": "0x40122a",
+      "manifest_sha256": "61639688b92587f138022e6293e3736a3590192fc4eebc38caf5624ee282e9c4"
+    }
+  }
+}

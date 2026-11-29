@@ -1,0 +1,3 @@
+Explain the input format, lookup table, matching behavior, how any adjustment works, the helper call flow, and how failure is reported. Predict exact stdout and exit status for "oak", "+fir", "Elm", and "+" as single arguments. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

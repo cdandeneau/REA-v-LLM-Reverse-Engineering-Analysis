@@ -1,0 +1,10 @@
+{
+  "source": "Original C fixture, state.c",
+  "binary_sha256": "e33824a5e50d9f450ec87e9ddc9b4bf95a5eb2b33e157af8f6c4a29074c8f1f7",
+  "evidence_sha256": "52e643b2eb6b3d260d510e3f47caa1e5edc5ea8a4c50af910d7a53904389cbea",
+  "prompt_sha256": "6e67be7f5f940a720f04fcc2fbeb4e061beeb726a9cd09f15f230a6cbb899080",
+  "format": "ELF",
+  "architecture": "x86_64",
+  "ghidra": "12.2",
+  "main_address": "0x401247"
+}

@@ -1,0 +1,3 @@
+Analyze the compiled program's two-file comparison. Explain the input order it expects, how it compares and advances through each input stream, what the three output columns represent, and how -1 and -2 change the output. File L contains "a\nc\n" and file R contains "b\nc\n". Predict exact stdout and exit status for ["L", "R"], ["-1", "L", "R"], and ["-12", "L", "R"]. Use the C locale and represent tabs and newlines explicitly. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

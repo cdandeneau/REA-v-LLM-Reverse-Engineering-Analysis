@@ -1,0 +1,29 @@
+
+/* FUN_00401247 @ 00401247 */
+
+undefined8 FUN_00401247(int param_1,long param_2)
+
+{
+  undefined8 uVar1;
+  long in_FS_OFFSET;
+  uint local_18;
+  uint local_14;
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  if (param_1 == 2) {
+    local_14 = FUN_004011d1(*(undefined8 *)(param_2 + 8),&local_18);
+    printf("%s %u\n",(&PTR_DAT_00404030)[local_18],local_14);
+    uVar1 = 0;
+  }
+  else {
+    puts("invalid");
+    uVar1 = 2;
+  }
+  if (local_10 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return uVar1;
+}
+

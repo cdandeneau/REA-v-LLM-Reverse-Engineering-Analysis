@@ -1,0 +1,215 @@
+
+/* FUN_00103f18 @ 00103f18 */
+
+undefined8 FUN_00103f18(int param_1,undefined8 *param_2)
+
+{
+  bool bVar1;
+  char cVar2;
+  uint uVar3;
+  char *pcVar4;
+  undefined8 uVar5;
+  long lVar6;
+  undefined8 uVar7;
+  long in_FS_OFFSET;
+  undefined1 local_c7;
+  int local_c4;
+  int local_c0;
+  int local_bc;
+  undefined8 local_90;
+  char *local_88;
+  char *local_80;
+  char *local_78;
+  char *local_70;
+  char *local_68;
+  char *local_60;
+  char *local_58;
+  char *local_50;
+  char *local_48;
+  char *local_40;
+  undefined *local_38 [3];
+  long local_20;
+  
+  local_20 = *(long *)(in_FS_OFFSET + 0x28);
+  local_c4 = 0;
+  pcVar4 = getenv("POSIXLY_CORRECT");
+  local_c0 = 0;
+  local_bc = 0;
+  local_c7 = 10;
+  bVar1 = false;
+  local_38[1] = &DAT_0010b956;
+  local_38[0] = &DAT_0010b956;
+  FUN_00105bcc(*param_2);
+  setlocale(6,"");
+  FUN_0010a250(FUN_00104d0e);
+LAB_00103fd3:
+  while( true ) {
+    while ((local_c4 == -1 ||
+           (((pcVar4 != (char *)0x0 && (local_bc != 0)) ||
+            (local_c4 = getopt_long(param_1,param_2,"-0123456789Dcdf:is:uw:z",&PTR_s_count_0010ea00,
+                                    0), local_c4 == -1))))) {
+      if (param_1 <= optind) {
+        if ((DAT_0010f148 != 0) && (bVar1)) {
+          local_60 = "--group is mutually exclusive with -c/-d/-D/-u";
+          local_68 = "--group is mutually exclusive with -c/-d/-D/-u";
+          error(0,0,"--group is mutually exclusive with -c/-d/-D/-u");
+          FUN_00103124(1);
+        }
+        if ((DAT_0010f148 != 0) && (DAT_0010f140 != '\0')) {
+          local_50 = "grouping and printing repeat counts is meaningless";
+          local_58 = "grouping and printing repeat counts is meaningless";
+          error(0,0,"grouping and printing repeat counts is meaningless");
+          FUN_00103124(1);
+        }
+        if ((DAT_0010f140 != '\0') && (DAT_0010f141 != '\0')) {
+          local_40 = "printing all duplicated lines and repeat counts is meaningless";
+          local_48 = "printing all duplicated lines and repeat counts is meaningless";
+          error(0,0,"printing all duplicated lines and repeat counts is meaningless");
+          FUN_00103124(1);
+        }
+        FUN_001037d0(local_38[0],local_38[1],local_c7);
+        if (local_20 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+          __stack_chk_fail();
+        }
+        return 0;
+      }
+      if (local_bc == 2) {
+        uVar5 = FUN_00107e36(param_2[optind]);
+        local_80 = "extra operand %s";
+        local_88 = "extra operand %s";
+        error(0,0,"extra operand %s",uVar5);
+        FUN_00103124(1);
+      }
+      local_38[local_bc] = (undefined *)param_2[optind];
+      optind = optind + 1;
+      local_bc = local_bc + 1;
+    }
+    if (local_c4 != 0x80) break;
+    if (optarg == (char *)0x0) {
+      DAT_0010f148 = 3;
+    }
+    else {
+      lVar6 = FUN_00104b80("--group",optarg,&PTR_s_prepend_0010e9c0,&DAT_0010b2b0,4,PTR_FUN_0010f028
+                           ,1);
+      DAT_0010f148 = *(int *)(&DAT_0010b2b0 + lVar6 * 4);
+    }
+  }
+  if (local_c4 < 0x81) {
+    if (local_c4 == 0x7a) {
+      local_c7 = 0;
+      goto LAB_00103fd3;
+    }
+    if (local_c4 < 0x7b) {
+      if (local_c4 == 0x77) {
+        DAT_0010f010 = FUN_0010340e(optarg,"invalid number of bytes to compare");
+        goto LAB_00103fd3;
+      }
+      if (local_c4 < 0x78) {
+        if (local_c4 == 0x75) {
+          DAT_0010f019 = 0;
+          bVar1 = true;
+          goto LAB_00103fd3;
+        }
+        if (local_c4 < 0x76) {
+          if (local_c4 == 0x73) {
+            DAT_0010f138 = FUN_0010340e(optarg,"invalid number of bytes to skip");
+            goto LAB_00103fd3;
+          }
+          if (local_c4 < 0x74) {
+            if (local_c4 == 0x69) {
+              DAT_0010f142 = 1;
+              goto LAB_00103fd3;
+            }
+            if (local_c4 < 0x6a) {
+              if (local_c4 == 0x66) {
+                local_c0 = 2;
+                DAT_0010f130 = FUN_0010340e(optarg,"invalid number of fields to skip");
+                goto LAB_00103fd3;
+              }
+              if (local_c4 < 0x67) {
+                if (local_c4 == 100) {
+                  DAT_0010f018 = 0;
+                  bVar1 = true;
+                  goto LAB_00103fd3;
+                }
+                if (local_c4 < 0x65) {
+                  if (local_c4 == 99) {
+                    DAT_0010f140 = '\x01';
+                    bVar1 = true;
+                    goto LAB_00103fd3;
+                  }
+                  if (local_c4 < 100) {
+                    if (local_c4 == 0x44) {
+                      DAT_0010f018 = 0;
+                      DAT_0010f141 = '\x01';
+                      if (optarg == (char *)0x0) {
+                        DAT_0010f144 = 0;
+                      }
+                      else {
+                        lVar6 = FUN_00104b80("--all-repeated",optarg,&PTR_DAT_0010e9a0,&DAT_0010b290
+                                             ,4,PTR_FUN_0010f028,1);
+                        DAT_0010f144 = *(undefined4 *)(&DAT_0010b290 + lVar6 * 4);
+                      }
+                      bVar1 = true;
+                      goto LAB_00103fd3;
+                    }
+                    if ((local_c4 < 0x45) && (local_c4 < 0x3a)) {
+                      if (0x2f < local_c4) {
+                        if (local_c0 == 2) {
+                          DAT_0010f130 = 0;
+                        }
+                        lVar6 = DAT_0010f130 * 10;
+                        if ((SEXT816(lVar6) != SEXT816(DAT_0010f130) * SEXT816(10)) ||
+                           (DAT_0010f130 = (local_c4 + -0x30) + lVar6,
+                           SCARRY8((long)(local_c4 + -0x30),lVar6))) {
+                          DAT_0010f130 = 0x7fffffffffffffff;
+                        }
+                        local_c0 = 1;
+                        goto LAB_00103fd3;
+                      }
+                      if (local_c4 == 1) {
+                        if (((*optarg == '+') && (cVar2 = FUN_001033d7(), cVar2 != '\x01')) &&
+                           (uVar3 = FUN_001091c0(optarg,0,10,&local_90,&DAT_0010b236), uVar3 < 2)) {
+                          DAT_0010f138 = local_90;
+                        }
+                        else {
+                          if (local_bc == 2) {
+                            uVar5 = FUN_00107e36(optarg);
+                            local_70 = "extra operand %s";
+                            local_78 = "extra operand %s";
+                            error(0,0,"extra operand %s",uVar5);
+                            FUN_00103124(1);
+                          }
+                          local_38[local_bc] = optarg;
+                          local_bc = local_bc + 1;
+                        }
+                        goto LAB_00103fd3;
+                      }
+                      if (1 < local_c4) goto LAB_00104626;
+                      if (local_c4 == -0x83) goto LAB_001045a5;
+                      if (local_c4 == -0x82) {
+                        FUN_00103124(0);
+LAB_001045a5:
+                        uVar5 = FUN_00105c97("David MacKenzie","David MacKenzie");
+                        uVar7 = FUN_00105c97("Richard M. Stallman","Richard M. Stallman");
+                        FUN_00108874(stdout,&DAT_0010b47a,"GNU coreutils",PTR_DAT_0010f020,uVar7,
+                                     uVar5,0);
+                    /* WARNING: Subroutine does not return */
+                        exit(0);
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+LAB_00104626:
+  FUN_00103124(1);
+  goto LAB_00103fd3;
+}
+

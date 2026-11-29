@@ -1,0 +1,26 @@
+
+/* FUN_0040122a @ 0040122a */
+
+undefined8 FUN_0040122a(int param_1,long param_2)
+
+{
+  undefined8 uVar1;
+  uint local_c;
+  
+  if (param_1 == 2) {
+    local_c = FUN_004011d4(*(undefined8 *)(param_2 + 8));
+  }
+  else {
+    local_c = 0xffffffff;
+  }
+  if ((int)local_c < 0) {
+    puts("unknown");
+    uVar1 = 2;
+  }
+  else {
+    printf("%d\n",(ulong)local_c);
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+

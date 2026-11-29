@@ -1,0 +1,36 @@
+{
+  "group": "A",
+  "model": "claude-opus-5-5",
+  "max_tokens_per_request": 4096,
+  "evidence_scope": "main",
+  "protocol_version": 2,
+  "status": "completed",
+  "accuracy": 0.125,
+  "tool_calls": 0,
+  "api_requests": 1,
+  "usage": {
+    "input_tokens": 231,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1641
+  },
+  "estimated_api_cost_usd": 0.033744,
+  "started_utc": "2026-11-29T08:16:02.399056+00:00",
+  "benchmark_target": "juliet",
+  "binary_sha256": "3c488edde545213bc0c1bb541a2a81154953de3008ef733c228157d10892fa0e",
+  "evidence_sha256": "506f80e14987cfbd1ab07a8e7b4a7f24e1a96cc1dfe20671e954560bf20f03b0",
+  "prompt_sha256": "9d647a19fc983b807ffc73ec9a8e149426d76b105615b568387f7f1dbb4a967f",
+  "preparation": {
+    "source": "NIST SARD Juliet C/C++ 1.3, CWE457 int_64 good paths",
+    "binary_sha256": "3c488edde545213bc0c1bb541a2a81154953de3008ef733c228157d10892fa0e",
+    "evidence_sha256": "506f80e14987cfbd1ab07a8e7b4a7f24e1a96cc1dfe20671e954560bf20f03b0",
+    "prompt_sha256": "9d647a19fc983b807ffc73ec9a8e149426d76b105615b568387f7f1dbb4a967f",
+    "format": "ELF",
+    "architecture": "x86_64",
+    "ghidra": "12.2",
+    "main_address": "0x401236"
+  },
+  "returned_model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "elapsed_seconds": 17.259728117000122
+}

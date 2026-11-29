@@ -1,0 +1,254 @@
+
+/* FUN_0010547e @ 0010547e */
+
+byte FUN_0010547e(int param_1,undefined8 *param_2)
+
+{
+  bool bVar1;
+  bool bVar2;
+  char cVar3;
+  byte bVar4;
+  int iVar5;
+  uint uVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  size_t sVar10;
+  int *piVar11;
+  uint uVar12;
+  bool bVar13;
+  bool local_d7;
+  char *local_98;
+  code *local_90;
+  byte bStack_1b;
+  
+  bVar1 = false;
+  bVar2 = false;
+  local_98 = (char *)0x0;
+  FUN_00108872(*param_2);
+  setlocale(6,"");
+  FUN_0010c110(FUN_00107233);
+LAB_00105948:
+  while( true ) {
+    iVar5 = getopt_long(param_1,param_2,"b:c:d:f:F:nO:szw",&PTR_s_bytes_00111a00,0);
+    if (iVar5 == -1) {
+      if (local_98 == (char *)0x0) {
+        error(0,0,"you must specify a list of bytes, characters, or fields");
+        FUN_001031b8(1);
+      }
+      if ((DAT_001121a8 == 1) || (DAT_001121a8 == 2)) {
+        if ((bVar1) || (DAT_001121a2 != '\0')) {
+          error(0,0,"an input delimiter makes sense\n\tonly when operating on fields");
+          FUN_001031b8(1);
+        }
+        if (DAT_00112158 != '\0') {
+          error(0,0,"suppressing non-delimited lines makes sense\n\tonly when operating on fields");
+          FUN_001031b8(1);
+        }
+      }
+      if ((bVar1) && (bVar2)) {
+        error(0,0,"-d and -w are mutually exclusive");
+        FUN_001031b8(1);
+      }
+      if ((bVar1) && (!bVar2)) {
+        DAT_001121a2 = '\0';
+      }
+      if ((DAT_001121a8 == 1) || (DAT_001121a8 == 2)) {
+        uVar12 = 4;
+      }
+      else {
+        uVar12 = 0;
+      }
+      if (DAT_00112159 == '\0') {
+        uVar6 = 0;
+      }
+      else {
+        uVar6 = 2;
+      }
+      FUN_00106091(local_98,uVar6 | uVar12);
+      if (!bVar1) {
+        DAT_00112170 = 9;
+        DAT_00112160 = FUN_00108365(9,1);
+      }
+      if (DAT_00112188 == (char *)0x0) {
+        DAT_00112188 = &DAT_00112190;
+        if (DAT_001121a4 == '\0') {
+          FUN_001037dc(&DAT_00112190,&DAT_00112170,DAT_00112160._5_1_);
+          DAT_00112180 = DAT_00112160 >> 0x28 & 0xff;
+        }
+        else {
+          DAT_00112190 = 0x20;
+          DAT_00112180 = 1;
+        }
+      }
+      local_90 = (code *)0x0;
+      if (DAT_001121a8 == 3) {
+        if (DAT_001121a2 == '\0') {
+          cVar3 = FUN_00103571();
+          if (cVar3 == '\0') {
+            local_90 = FUN_00104aa3;
+          }
+          else {
+            local_90 = FUN_00104ac7;
+          }
+        }
+        else {
+          local_90 = FUN_0010528e;
+        }
+      }
+      else if (DAT_001121a8 < 4) {
+        if (DAT_001121a8 == 1) {
+          sVar10 = __ctype_get_mb_cur_max();
+          if ((sVar10 < 2) || (DAT_001121a1 != '\x01')) {
+            local_90 = FUN_001043c8;
+          }
+          else {
+            local_90 = FUN_001047ff;
+          }
+        }
+        else if (DAT_001121a8 == 2) {
+          sVar10 = __ctype_get_mb_cur_max();
+          if (sVar10 < 2) {
+            local_90 = FUN_001043c8;
+          }
+          else {
+            local_90 = FUN_00104823;
+          }
+        }
+      }
+      if (local_90 == (code *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        __assert_fail("cut_stream","src/cut.c",0x5a1,"main");
+      }
+      if (param_1 == optind) {
+        local_d7 = (bool)FUN_001052da(&DAT_0010da90,local_90);
+      }
+      else {
+        local_d7 = true;
+        for (; optind < param_1; optind = optind + 1) {
+          bVar4 = FUN_001052da(param_2[optind],local_90);
+          local_d7 = (bVar4 & local_d7) != 0;
+        }
+      }
+      if ((DAT_001121a0 != '\0') && (iVar5 = fclose(stdin), iVar5 == -1)) {
+        piVar11 = __errno_location();
+        error(0,*piVar11,&DAT_0010da90);
+        local_d7 = false;
+      }
+      return local_d7 ^ 1;
+    }
+    if (iVar5 != 0x80) break;
+    DAT_00112159 = '\x01';
+  }
+  if (iVar5 < 0x81) {
+    if (iVar5 == 0x7a) {
+      DAT_00112010 = 0;
+      goto LAB_00105948;
+    }
+    if (iVar5 < 0x7b) {
+      if (iVar5 == 0x77) {
+        DAT_001121a2 = '\x01';
+        bVar2 = true;
+        bVar13 = optarg != (char *)0x0;
+        if (bVar13) {
+          FUN_00106e10("--whitespace-delimited",optarg,&PTR_s_trimmed_001119e0,&DAT_0010d2b8,4,
+                       PTR_FUN_00112028,1);
+        }
+        DAT_001121a3 = bVar13;
+        goto LAB_00105948;
+      }
+      if (iVar5 < 0x78) {
+        if (iVar5 == 0x73) {
+          DAT_00112158 = '\x01';
+          goto LAB_00105948;
+        }
+        if (0x73 < iVar5) goto LAB_0010593e;
+        if (iVar5 == 0x6e) {
+          DAT_001121a1 = '\x01';
+          goto LAB_00105948;
+        }
+        if (iVar5 < 0x6f) {
+          if (iVar5 == 0x66) {
+LAB_0010564e:
+            if ((iVar5 == 0x66) || (iVar5 == 0x46)) {
+              DAT_001121a8 = 3;
+            }
+            if (iVar5 == 0x46) {
+              DAT_001121a2 = '\x01';
+              DAT_001121a4 = '\x01';
+            }
+            if (local_98 != (char *)0x0) {
+              error(0,0,"only one list may be specified");
+              FUN_001031b8(1);
+            }
+            local_98 = optarg;
+            goto LAB_00105948;
+          }
+          if (iVar5 < 0x67) {
+            if (iVar5 == 100) {
+              DAT_00112160 = FUN_00108659(optarg);
+              bStack_1b = (byte)(DAT_00112160 >> 0x28);
+              if ((*optarg != '\0') && (optarg[bStack_1b] != '\0')) {
+                error(0,0,"the delimiter must be a single character");
+                FUN_001031b8(1);
+              }
+              FUN_001037dc(&DAT_00112170,optarg,bStack_1b);
+              bVar1 = true;
+              goto LAB_00105948;
+            }
+            if (iVar5 < 0x65) {
+              if (iVar5 == 99) {
+LAB_0010563b:
+                if (iVar5 == 99) {
+                  DAT_001121a8 = 2;
+                }
+                goto LAB_0010564e;
+              }
+              if (iVar5 < 100) {
+                if (iVar5 == 0x62) {
+                  DAT_001121a8 = 1;
+                  goto LAB_0010563b;
+                }
+                if (iVar5 < 99) {
+                  if (iVar5 == 0x4f) {
+                    if (*optarg == '\0') {
+                      DAT_00112180 = 1;
+                    }
+                    else {
+                      DAT_00112180 = strlen(optarg);
+                    }
+                    DAT_00112188 = optarg;
+                    goto LAB_00105948;
+                  }
+                  if (iVar5 < 0x50) {
+                    if (iVar5 == 0x46) goto LAB_0010564e;
+                    if (iVar5 < 0x47) {
+                      if (iVar5 == -0x83) {
+LAB_001058a4:
+                        uVar7 = FUN_0010893d("Jim Meyering","Jim Meyering");
+                        uVar8 = FUN_0010893d("David MacKenzie","David MacKenzie");
+                        uVar9 = FUN_0010893d("David M. Ihnat","David M. Ihnat");
+                        FUN_0010b44c(stdout,&DAT_0010d416,"GNU coreutils",PTR_DAT_00112020,uVar9,
+                                     uVar8,uVar7,0);
+                    /* WARNING: Subroutine does not return */
+                        exit(0);
+                      }
+                      if (iVar5 == -0x82) {
+                        FUN_001031b8(0);
+                        goto LAB_001058a4;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+LAB_0010593e:
+  FUN_001031b8(1);
+  goto LAB_00105948;
+}
+

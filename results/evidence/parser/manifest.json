@@ -1,0 +1,10 @@
+{
+  "source": "Original C fixture, parser.c",
+  "binary_sha256": "a5340ebd72ca3cf144b38dc79e1b9976281928ed6800a1e8c2df90b78e6c47ce",
+  "evidence_sha256": "da8f7dcd010d072cbae55a6b22bc7235d204e5a108142fb31fbac84f044b65a2",
+  "prompt_sha256": "55cf54edb364cfeef54eb76fc327405b7be3b7cf50df23f10435b4f4de28e81c",
+  "format": "ELF",
+  "architecture": "x86_64",
+  "ghidra": "12.2",
+  "main_address": "0x4012ad"
+}

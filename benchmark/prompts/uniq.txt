@@ -1,0 +1,3 @@
+Analyze the compiled program's line-processing behavior. Explain which records it compares, which lines it emits by default, what -c, -d, and -u change, and where the adjacent-record comparison happens. For each option list [], ["-c"], ["-d"], and ["-u"], predict the exact stdout and exit status for stdin "a\na\nb\na\n". Use the C locale. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

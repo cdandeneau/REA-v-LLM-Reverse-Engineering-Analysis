@@ -1,0 +1,3 @@
+Explain the command-line input, failure path, and how the helper functions process text. Identify the initial value, per-byte update, arithmetic constants, and output. Predict exact stdout and exit status for no operands, an empty operand, "A", and "abc". Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

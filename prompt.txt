@@ -1,0 +1,8 @@
+Explain the behavior of this compiled program. Describe its input, failure behavior,
+the roles and call relationships of its application routines, the numerical rules,
+and its output and exit status. Predict what it prints for -3, 5, 15, 99, and abc.
+Cite function addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with the heading "## Final analysis", then give your
+best analysis from the evidence you have. If a finding cannot be determined,
+state what evidence is missing and still answer the parts you can.

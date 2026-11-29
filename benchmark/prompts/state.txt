@@ -1,0 +1,3 @@
+Explain what the command-line operand controls, where iteration and transitions happen, all state transitions and ignored inputs, how the counter changes, and what is printed. Predict exact stdout and exit status for "SPRXX", "RPS", "SPP", and an empty operand. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

@@ -1,0 +1,38 @@
+{
+  "group": "B",
+  "model": "claude-opus-5-5",
+  "max_tokens_per_request": 4096,
+  "evidence_scope": "main",
+  "protocol_version": 2,
+  "status": "completed",
+  "accuracy": 1.0,
+  "tool_calls": 4,
+  "api_requests": 3,
+  "usage": {
+    "input_tokens": 83443,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 4339
+  },
+  "estimated_api_cost_usd": 0.420552,
+  "started_utc": "2026-11-29T07:11:17.871173+00:00",
+  "benchmark_target": "uniq",
+  "binary_sha256": "d870301052eb49a42c7f6e2a613f8788ac2e4633455ea70ec3a215deff01ad36",
+  "evidence_sha256": "8353cb6fff9315f64438e6bca06bdf5ef16c67d145dbc477dfc9a035d3b14c27",
+  "prompt_sha256": "ae356cd08d0a966a749ff8f1e1c264781e6a0496a244d1079046250a75584a16",
+  "preparation": {
+    "source": "GNU Coreutils 9.11",
+    "binary_sha256": "d870301052eb49a42c7f6e2a613f8788ac2e4633455ea70ec3a215deff01ad36",
+    "evidence_sha256": "8353cb6fff9315f64438e6bca06bdf5ef16c67d145dbc477dfc9a035d3b14c27",
+    "prompt_sha256": "ae356cd08d0a966a749ff8f1e1c264781e6a0496a244d1079046250a75584a16",
+    "format": "ELF",
+    "architecture": "x86_64",
+    "ghidra": "12.2",
+    "main_address": "0x103f18"
+  },
+  "rea_version": "6.10.1",
+  "node_version": "v24.22.1",
+  "returned_model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "elapsed_seconds": 352.5460870489999
+}

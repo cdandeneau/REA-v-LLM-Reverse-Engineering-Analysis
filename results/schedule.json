@@ -1,0 +1,434 @@
+[
+  {
+    "pair": 1,
+    "repeat": 1,
+    "target": "coreutils",
+    "group": "A"
+  },
+  {
+    "pair": 1,
+    "repeat": 1,
+    "target": "coreutils",
+    "group": "B"
+  },
+  {
+    "pair": 2,
+    "repeat": 1,
+    "target": "uniq",
+    "group": "B"
+  },
+  {
+    "pair": 2,
+    "repeat": 1,
+    "target": "uniq",
+    "group": "A"
+  },
+  {
+    "pair": 3,
+    "repeat": 1,
+    "target": "cut",
+    "group": "A"
+  },
+  {
+    "pair": 3,
+    "repeat": 1,
+    "target": "cut",
+    "group": "B"
+  },
+  {
+    "pair": 4,
+    "repeat": 1,
+    "target": "comm",
+    "group": "B"
+  },
+  {
+    "pair": 4,
+    "repeat": 1,
+    "target": "comm",
+    "group": "A"
+  },
+  {
+    "pair": 5,
+    "repeat": 1,
+    "target": "juliet",
+    "group": "A"
+  },
+  {
+    "pair": 5,
+    "repeat": 1,
+    "target": "juliet",
+    "group": "B"
+  },
+  {
+    "pair": 6,
+    "repeat": 1,
+    "target": "juliet-direct",
+    "group": "B"
+  },
+  {
+    "pair": 6,
+    "repeat": 1,
+    "target": "juliet-direct",
+    "group": "A"
+  },
+  {
+    "pair": 7,
+    "repeat": 1,
+    "target": "juliet-branch",
+    "group": "A"
+  },
+  {
+    "pair": 7,
+    "repeat": 1,
+    "target": "juliet-branch",
+    "group": "B"
+  },
+  {
+    "pair": 8,
+    "repeat": 1,
+    "target": "juliet-return",
+    "group": "B"
+  },
+  {
+    "pair": 8,
+    "repeat": 1,
+    "target": "juliet-return",
+    "group": "A"
+  },
+  {
+    "pair": 9,
+    "repeat": 1,
+    "target": "checksum",
+    "group": "A"
+  },
+  {
+    "pair": 9,
+    "repeat": 1,
+    "target": "checksum",
+    "group": "B"
+  },
+  {
+    "pair": 10,
+    "repeat": 1,
+    "target": "parser",
+    "group": "B"
+  },
+  {
+    "pair": 10,
+    "repeat": 1,
+    "target": "parser",
+    "group": "A"
+  },
+  {
+    "pair": 11,
+    "repeat": 1,
+    "target": "state",
+    "group": "A"
+  },
+  {
+    "pair": 11,
+    "repeat": 1,
+    "target": "state",
+    "group": "B"
+  },
+  {
+    "pair": 12,
+    "repeat": 1,
+    "target": "lookup",
+    "group": "B"
+  },
+  {
+    "pair": 12,
+    "repeat": 1,
+    "target": "lookup",
+    "group": "A"
+  },
+  {
+    "pair": 13,
+    "repeat": 2,
+    "target": "juliet",
+    "group": "B"
+  },
+  {
+    "pair": 13,
+    "repeat": 2,
+    "target": "juliet",
+    "group": "A"
+  },
+  {
+    "pair": 14,
+    "repeat": 2,
+    "target": "juliet-direct",
+    "group": "A"
+  },
+  {
+    "pair": 14,
+    "repeat": 2,
+    "target": "juliet-direct",
+    "group": "B"
+  },
+  {
+    "pair": 15,
+    "repeat": 2,
+    "target": "juliet-branch",
+    "group": "B"
+  },
+  {
+    "pair": 15,
+    "repeat": 2,
+    "target": "juliet-branch",
+    "group": "A"
+  },
+  {
+    "pair": 16,
+    "repeat": 2,
+    "target": "juliet-return",
+    "group": "A"
+  },
+  {
+    "pair": 16,
+    "repeat": 2,
+    "target": "juliet-return",
+    "group": "B"
+  },
+  {
+    "pair": 17,
+    "repeat": 2,
+    "target": "checksum",
+    "group": "B"
+  },
+  {
+    "pair": 17,
+    "repeat": 2,
+    "target": "checksum",
+    "group": "A"
+  },
+  {
+    "pair": 18,
+    "repeat": 2,
+    "target": "parser",
+    "group": "A"
+  },
+  {
+    "pair": 18,
+    "repeat": 2,
+    "target": "parser",
+    "group": "B"
+  },
+  {
+    "pair": 19,
+    "repeat": 2,
+    "target": "state",
+    "group": "B"
+  },
+  {
+    "pair": 19,
+    "repeat": 2,
+    "target": "state",
+    "group": "A"
+  },
+  {
+    "pair": 20,
+    "repeat": 2,
+    "target": "lookup",
+    "group": "A"
+  },
+  {
+    "pair": 20,
+    "repeat": 2,
+    "target": "lookup",
+    "group": "B"
+  },
+  {
+    "pair": 21,
+    "repeat": 2,
+    "target": "coreutils",
+    "group": "B"
+  },
+  {
+    "pair": 21,
+    "repeat": 2,
+    "target": "coreutils",
+    "group": "A"
+  },
+  {
+    "pair": 22,
+    "repeat": 2,
+    "target": "uniq",
+    "group": "A"
+  },
+  {
+    "pair": 22,
+    "repeat": 2,
+    "target": "uniq",
+    "group": "B"
+  },
+  {
+    "pair": 23,
+    "repeat": 2,
+    "target": "cut",
+    "group": "B"
+  },
+  {
+    "pair": 23,
+    "repeat": 2,
+    "target": "cut",
+    "group": "A"
+  },
+  {
+    "pair": 24,
+    "repeat": 2,
+    "target": "comm",
+    "group": "A"
+  },
+  {
+    "pair": 24,
+    "repeat": 2,
+    "target": "comm",
+    "group": "B"
+  },
+  {
+    "pair": 25,
+    "repeat": 3,
+    "target": "checksum",
+    "group": "A"
+  },
+  {
+    "pair": 25,
+    "repeat": 3,
+    "target": "checksum",
+    "group": "B"
+  },
+  {
+    "pair": 26,
+    "repeat": 3,
+    "target": "parser",
+    "group": "B"
+  },
+  {
+    "pair": 26,
+    "repeat": 3,
+    "target": "parser",
+    "group": "A"
+  },
+  {
+    "pair": 27,
+    "repeat": 3,
+    "target": "state",
+    "group": "A"
+  },
+  {
+    "pair": 27,
+    "repeat": 3,
+    "target": "state",
+    "group": "B"
+  },
+  {
+    "pair": 28,
+    "repeat": 3,
+    "target": "lookup",
+    "group": "B"
+  },
+  {
+    "pair": 28,
+    "repeat": 3,
+    "target": "lookup",
+    "group": "A"
+  },
+  {
+    "pair": 29,
+    "repeat": 3,
+    "target": "coreutils",
+    "group": "A"
+  },
+  {
+    "pair": 29,
+    "repeat": 3,
+    "target": "coreutils",
+    "group": "B"
+  },
+  {
+    "pair": 30,
+    "repeat": 3,
+    "target": "uniq",
+    "group": "B"
+  },
+  {
+    "pair": 30,
+    "repeat": 3,
+    "target": "uniq",
+    "group": "A"
+  },
+  {
+    "pair": 31,
+    "repeat": 3,
+    "target": "cut",
+    "group": "A"
+  },
+  {
+    "pair": 31,
+    "repeat": 3,
+    "target": "cut",
+    "group": "B"
+  },
+  {
+    "pair": 32,
+    "repeat": 3,
+    "target": "comm",
+    "group": "B"
+  },
+  {
+    "pair": 32,
+    "repeat": 3,
+    "target": "comm",
+    "group": "A"
+  },
+  {
+    "pair": 33,
+    "repeat": 3,
+    "target": "juliet",
+    "group": "A"
+  },
+  {
+    "pair": 33,
+    "repeat": 3,
+    "target": "juliet",
+    "group": "B"
+  },
+  {
+    "pair": 34,
+    "repeat": 3,
+    "target": "juliet-direct",
+    "group": "B"
+  },
+  {
+    "pair": 34,
+    "repeat": 3,
+    "target": "juliet-direct",
+    "group": "A"
+  },
+  {
+    "pair": 35,
+    "repeat": 3,
+    "target": "juliet-branch",
+    "group": "A"
+  },
+  {
+    "pair": 35,
+    "repeat": 3,
+    "target": "juliet-branch",
+    "group": "B"
+  },
+  {
+    "pair": 36,
+    "repeat": 3,
+    "target": "juliet-return",
+    "group": "B"
+  },
+  {
+    "pair": 36,
+    "repeat": 3,
+    "target": "juliet-return",
+    "group": "A"
+  }
+]

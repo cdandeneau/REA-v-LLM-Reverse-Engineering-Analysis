@@ -1,0 +1,10 @@
+{
+  "source": "Original C fixture, checksum.c",
+  "binary_sha256": "be5e6b2efafd1aecc1fc4a04e04400e0c9e8761cb731d935696d54b13667e94c",
+  "evidence_sha256": "1e3f03e2b355d8ae2bfcdcf5157ec0ebc676dc9e5ad18305d1a52d577e9ddf6b",
+  "prompt_sha256": "7003a859e8911a1027b84ce77d2ea6c4a5ae27e0fb44c010f3b6eafabd63bf2c",
+  "format": "ELF",
+  "architecture": "x86_64",
+  "ghidra": "12.2",
+  "main_address": "0x4011e1"
+}

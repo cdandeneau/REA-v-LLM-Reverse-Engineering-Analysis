@@ -1,0 +1,3 @@
+Analyze the compiled program's input and field-selection behavior. Explain what -b, -d, -f, and -s do, how selection indices are counted, how lines without a field delimiter are handled, and which routines perform the selection. For stdin "a:b:c\nsolo\nx:y:z\n", predict exact stdout and exit status for ["-d", ":", "-f", "2"], ["-s", "-d", ":", "-f", "2"], ["-b", "1,3"], and []. Use the C locale. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

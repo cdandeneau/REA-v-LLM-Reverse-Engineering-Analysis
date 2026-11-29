@@ -1,0 +1,3 @@
+Explain the normal call flow and how memory is obtained, initialized, used, returned from a helper, and released. Explain what happens if the allocation fails. State whether input is needed and predict exact stdout and exit status on success. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

@@ -1,0 +1,10 @@
+
+/* FUN_004011c9 @ 004011c9 */
+
+undefined8 FUN_004011c9(void)
+
+{
+  FUN_00401196();
+  return 0;
+}
+

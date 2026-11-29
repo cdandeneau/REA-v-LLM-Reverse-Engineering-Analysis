@@ -1,0 +1,10 @@
+{
+  "source": "GNU Coreutils 9.11",
+  "binary_sha256": "bac6aa5dfa324b485b0e717227447357cab512a5568ce12df675257d9cc5623c",
+  "evidence_sha256": "603c3aafa0efcbae7dca8602215b84dd915d705757ce4682cd6bdce36d18938f",
+  "prompt_sha256": "fb0602a6174c42a6575e90d12d046e2f66b62631b0e8368d0e5a9da3215e7d28",
+  "format": "ELF",
+  "architecture": "x86_64",
+  "ghidra": "12.2",
+  "main_address": "0x10547e"
+}

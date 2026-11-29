@@ -1,0 +1,31 @@
+
+/* FUN_004012ad @ 004012ad */
+
+undefined8 FUN_004012ad(int param_1,long param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  long in_FS_OFFSET;
+  uint local_14;
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  if (param_1 == 2) {
+    iVar1 = FUN_004011fa(*(undefined8 *)(param_2 + 8),&local_14);
+    if (iVar1 != 0) {
+      printf("%u\n",(ulong)local_14);
+      uVar2 = 0;
+      goto LAB_0040131d;
+    }
+  }
+  puts("invalid");
+  uVar2 = 2;
+LAB_0040131d:
+  if (local_10 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return uVar2;
+}
+

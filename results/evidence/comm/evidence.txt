@@ -1,0 +1,114 @@
+
+/* FUN_0010410b @ 0010410b */
+
+void FUN_0010410b(int param_1,undefined8 *param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  
+  FUN_00105033(*param_2);
+  setlocale(6,"");
+  DAT_0010e130 = FUN_00104d46(3);
+  FUN_00109940(FUN_001045b9);
+LAB_001043cc:
+  while( true ) {
+    iVar2 = getopt_long(param_1,param_2,&DAT_0010a857,&PTR_s_check_order_0010dac0,0);
+    if (iVar2 == -1) {
+      if (DAT_0010e140 == 0) {
+        DAT_0010e140 = 1;
+      }
+      if (param_1 - optind < 2) {
+        if (optind < param_1) {
+          uVar4 = FUN_0010729d(param_2[(long)param_1 + -1]);
+          error(0,0,"missing operand after %s",uVar4);
+        }
+        else {
+          error(0,0,"missing operand");
+        }
+        FUN_00103005(1);
+      }
+      if (2 < param_1 - optind) {
+        uVar4 = FUN_0010729d(param_2[(long)optind + 2]);
+        error(0,0,"extra operand %s",uVar4);
+        FUN_00103005(1);
+      }
+      param_2 = param_2 + optind;
+      FUN_00103533();
+      DAT_0010e148 = param_2;
+      return;
+    }
+    if (iVar2 != 0x83) break;
+    DAT_0010e134 = 1;
+  }
+  if (iVar2 < 0x84) {
+    if (iVar2 == 0x82) {
+      if ((DAT_0010e140 != 0) && (cVar1 = FUN_001073e9(PTR_DAT_0010e018,optarg), cVar1 != '\x01')) {
+        error(1,0,"multiple output delimiters specified");
+      }
+      PTR_DAT_0010e018 = optarg;
+      if (*optarg == '\0') {
+        DAT_0010e140 = 1;
+      }
+      else {
+        DAT_0010e140 = strlen(optarg);
+      }
+      goto LAB_001043cc;
+    }
+    if (iVar2 < 0x83) {
+      if (iVar2 == 0x81) {
+        DAT_0010e138 = 2;
+        goto LAB_001043cc;
+      }
+      if (0x81 < iVar2) goto LAB_001043c2;
+      if (iVar2 == 0x80) {
+        DAT_0010e138 = 1;
+        goto LAB_001043cc;
+      }
+      if (iVar2 < 0x81) {
+        if (iVar2 == 0x7a) {
+          DAT_0010e013 = 0;
+          goto LAB_001043cc;
+        }
+        if (iVar2 < 0x7b) {
+          if (iVar2 == 0x33) {
+            DAT_0010e012 = 0;
+            goto LAB_001043cc;
+          }
+          if (iVar2 < 0x34) {
+            if (iVar2 == 0x32) {
+              DAT_0010e011 = 0;
+              goto LAB_001043cc;
+            }
+            if (iVar2 < 0x33) {
+              if (iVar2 == 0x31) {
+                DAT_0010e010 = 0;
+                goto LAB_001043cc;
+              }
+              if (iVar2 < 0x32) {
+                if (iVar2 == -0x83) {
+LAB_00104341:
+                  uVar4 = FUN_001050fe("David MacKenzie","David MacKenzie");
+                  uVar3 = FUN_001050fe("Richard M. Stallman","Richard M. Stallman");
+                  FUN_00107d60(stdout,&DAT_0010a42c,"GNU coreutils",PTR_DAT_0010e020,uVar3,uVar4,0);
+                    /* WARNING: Subroutine does not return */
+                  exit(0);
+                }
+                if (iVar2 == -0x82) {
+                  FUN_00103005(0);
+                  goto LAB_00104341;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+LAB_001043c2:
+  FUN_00103005(1);
+  goto LAB_001043cc;
+}
+

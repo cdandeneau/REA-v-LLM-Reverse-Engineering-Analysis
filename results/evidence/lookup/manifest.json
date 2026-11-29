@@ -1,0 +1,10 @@
+{
+  "source": "Original C fixture, lookup.c",
+  "binary_sha256": "8b191e97792c7d1e0cb5f626afa68851160d13542160e9a43cd4925c19fafca7",
+  "evidence_sha256": "bdceffe756d4f9f18b68f207922407766596be77879dab8d3d3ce73b1886383f",
+  "prompt_sha256": "9e4ab355263af583c66bcfd0b0e174f82ded3a106d49eb2ced0dcce7a58dbeeb",
+  "format": "ELF",
+  "architecture": "x86_64",
+  "ghidra": "12.2",
+  "main_address": "0x40122a"
+}

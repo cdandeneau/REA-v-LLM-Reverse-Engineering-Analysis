@@ -1,0 +1,3 @@
+Explain how the main routine delegates to helpers, how many paths run, and where each value is assigned and printed. Say whether the two paths exchange data and whether input is needed. Predict exact stdout and exit status. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.

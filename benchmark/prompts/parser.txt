@@ -1,0 +1,3 @@
+Explain the accepted input grammar, the helper routines and data flow, how successful values are computed, and the failure behavior. Predict exact stdout and exit status for "12:3", "007:02", "1000:2", and "3:+2" as single arguments. Cite addresses or other evidence where possible and flag uncertainty.
+
+Start the final answer with "## Final analysis". Give the best answer supported by the available evidence and explain what is missing for any unresolved finding.
